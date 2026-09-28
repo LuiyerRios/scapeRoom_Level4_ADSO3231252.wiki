@@ -1,4 +1,4 @@
-# 🐾 Project K-9: NEXUS-9 Escape Room (Level 4 - The Encrypted Terminal)
+# Project K-9: NEXUS-9 Escape Room (Level 4 - The Encrypted Terminal)
 
 Welcome to the official technical Wiki for **Group 4 - Level 4: The Encrypted Terminal**, part of the **Project K-9 NEXUS-9 Escape Room** initiative[cite: 5].
 
@@ -6,11 +6,11 @@ This repository hosts the mobile and web application module for **Level 4**, bui
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 **Project K-9 NEXUS-9** is an interactive Escape Room video game designed for Web, Android, and iOS[cite: 1, 5].
 
-### 🐕 Narrative Background
+### Narrative Background
 Luna, a Jack Russell Terrier, wakes up trapped inside a secret laboratory named **NEXUS-9**[cite: 1, 5]. The facility has entered emergency lockdown mode, and all exits are sealed[cite: 5]. To escape, Luna must navigate sequentially through **6 connected sectors**, solving puzzles, collecting security keys, and overriding system locks[cite: 5].
 
 ---
@@ -23,7 +23,7 @@ Luna, a Jack Russell Terrier, wakes up trapped inside a secret laboratory named 
 
 ---
 
-## 👥 Group 4 Identification & Scope
+## Group 4 Identification & Scope
 
 * **Course / Section:** ADSO - Ficha 3231252 (SENA - CDITI)[cite: 1, 5]
 * **Group:** Group 4 (Level 4)[cite: 1, 5]
@@ -36,7 +36,7 @@ Luna, a Jack Russell Terrier, wakes up trapped inside a secret laboratory named 
 
 ---
 
-## 💻 Level 4 Specification: "The Encrypted Terminal"
+## Level 4 Specification: "The Encrypted Terminal"
 
 In Level 4, Luna arrives in a dark room where a single security terminal illuminates the space displaying: `ACCESS DENIED — ENTER PASSWORD`[cite: 5].
 
@@ -50,7 +50,7 @@ In Level 4, Luna arrives in a dark room where a single security terminal illumin
 
 ---
 
-## 🎮 Global Game Rules & Features
+## Global Game Rules & Features
 
 | Feature | Description |
 | :--- | :--- |
@@ -62,7 +62,7 @@ In Level 4, Luna arrives in a dark room where a single security terminal illumin
 
 ---
 
-## 🗺️ Wiki Navigation
+##  Wiki Navigation
 
 - [User Stories (Level 4)](./User-Stories)
 - [System Architecture & Folder Structure](./Architecture)
