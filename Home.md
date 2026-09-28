@@ -15,7 +15,7 @@ Luna, a Jack Russell Terrier, wakes up trapped inside a secret laboratory named 
 
 ---
 
-## ⚙️ Key Technical Decision: Flutter & Dart Migration
+## Key Technical Decision: Flutter & Dart Migration
 
 * **Framework Shift:** The project was initially planned in Unity; however, the technical architecture was updated to leverage **Flutter & Dart** for cross-platform performance (Android, iOS, and Web) and responsive UI rendering[cite: 1, 5].
 * **Architecture Pattern:** Clean Code with modular widget components, state management for timer and puzzle state, and local persistence for idle autosave functionality[cite: 1, 5].
