@@ -25,4 +25,8 @@ This UML class diagram models the object-oriented architecture in Flutter/Dart f
 
 <img width="892" height="502" alt="Diagrama de componentes (1)" src="https://github.com/user-attachments/assets/2d20a6c3-e863-4924-9b1d-ad7af7085550" />
 
+***
+## 4. Deployment diagram - Level 4
+This diagram outlines the cross-platform deployment workflow for NEXUS-9 (Level 4) on Android and iOS devices. The source environment is a Windows developer PC containing the Flutter/Dart code, the Flutter SDK, and Android Studio; from here, the .apk executable is generated and installed directly onto Android phones, while the code is pushed via Git to the Apple environment. The iOS build environment—running on Mac hardware—receives the code via Git and processes the build to generate the .ipa installer. The target devices are Android phones and iPhones, which run the respective apps (.apk and .ipa) and utilize independent local storage to save game progress.
+<img width="862" height="522" alt="Deployment diagram_level 04 drawio" src="https://github.com/user-attachments/assets/8d60b9e7-bb58-49ca-8c26-4520ca46aed2" />
 
