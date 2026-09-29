@@ -19,5 +19,9 @@ This UML class diagram models the object-oriented architecture in Flutter/Dart f
 <img width="1816" height="960" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/9745709c-7b1e-44ce-a5b5-f5e13f9c75a2" />
 
  
+## 3. Component Diagram - Level 4: The Encrypted Terminal
+
+
+<img width="892" height="502" alt="Diagrama de componentes (1)" src="https://github.com/user-attachments/assets/2d20a6c3-e863-4924-9b1d-ad7af7085550" />
 
 
