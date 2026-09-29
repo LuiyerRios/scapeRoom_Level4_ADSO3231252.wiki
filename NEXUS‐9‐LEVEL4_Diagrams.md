@@ -12,7 +12,7 @@ This diagram describes how the Level 4 module connects to global state managemen
 
 ***
 
-##2. Class diagram.
+## 2. Class diagram.
 
 This UML class diagram models the object-oriented architecture in Flutter/Dart for Level 4: The Encrypted Terminal, structured as a module within the game's mobile monolithic application. It illustrates the integration between the touch user interface across the 6 mockups (Nivel04Screen, virtual keyboard, and hint panel), the internal level controller (Nivel04Controller) containing the three puzzle validation modules (PuzzleBinario, PuzzleCesar, and PuzzleContrasena), and the local persistence service (SmartAutosaveManager) responsible for saving Key 4 and game progress directly on the mobile device.  
 
