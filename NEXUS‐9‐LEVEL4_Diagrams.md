@@ -1,0 +1,23 @@
+#  Technical Diagrams, Architecture, and Roadmap (Level 4)
+
+This section compiles the diagrams for **Level 4: The Encrypted Terminal** within the **Flutter & Dart** architecture, as well as the project roadmap.
+
+---
+
+## 1. General Architecture Diagram
+
+This diagram describes how the Level 4 module connects to global state management, local storage, and the user interface in Flutter.
+
+<img width="1262" height="1071" alt="arquitectura_nivel04 drawio 0" src="https://github.com/user-attachments/assets/2935b2e4-7b33-40dd-9f6b-1c39bc30b126" />
+
+***
+
+##2. Class diagram.
+
+This UML class diagram models the object-oriented architecture in Flutter/Dart for Level 4: The Encrypted Terminal, structured as a module within the game's mobile monolithic application. It illustrates the integration between the touch user interface across the 6 mockups (Nivel04Screen, virtual keyboard, and hint panel), the internal level controller (Nivel04Controller) containing the three puzzle validation modules (PuzzleBinario, PuzzleCesar, and PuzzleContrasena), and the local persistence service (SmartAutosaveManager) responsible for saving Key 4 and game progress directly on the mobile device.  
+
+<img width="1816" height="960" alt="Diagrama de clases" src="https://github.com/user-attachments/assets/9745709c-7b1e-44ce-a5b5-f5e13f9c75a2" />
+
+ 
+
+
