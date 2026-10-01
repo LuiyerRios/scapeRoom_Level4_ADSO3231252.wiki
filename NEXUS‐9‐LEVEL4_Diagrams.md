@@ -31,3 +31,11 @@ This diagram outlines the cross-platform deployment workflow for NEXUS-9 (Level 
 
 <img width="862" height="522" alt="Deployment diagram_level 04 drawio" src="https://github.com/user-attachments/assets/8d60b9e7-bb58-49ca-8c26-4520ca46aed2" />
 
+***
+
+## 5. Roadmap
+
+Here is the activity diagram, which shows the dates that have been set for carrying out the previously specified workflow. 
+
+<img width="1342" height="376" alt="Captura de pantalla 2026-10-01 105626" src="https://github.com/user-attachments/assets/a7e3df73-6916-4d92-9e33-fcca4a3ebb67" />
+
